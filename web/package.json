@@ -50,7 +50,7 @@
         "@types/react-dom": "^19.2.3",
         "@vitejs/plugin-react": "^6.1.1",
         "@vitest/coverage-v8": "^5.0.5",
-        "jsdom": "^29.1.1",
+        "jsdom": "^31.0.1",
         "prettier": "^3.9.4",
         "tailwindcss": "^4.3.3",
         "typescript": "^7.0.2",
